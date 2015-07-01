@@ -5,11 +5,10 @@ Workflow:
 - The search data is stored in session
 - It redirects to the page to show data
 
-
 If the page is opened without params then it will restore saved filter from session.
 
 
-Options for search_filter:
+## Options for search_filter:
 ```
 save_session: true, 
 search_method: :post_and_redirect, 
@@ -21,7 +20,24 @@ When user submits the filter form, it will be POSTed to page defined by `:search
 Data for each filter are saved in session.
 
 
-Example:
+## Routes
+if used post method to a separate action (search_method: :post_and_redirect) then a route for search action should be created:
+
+
+Define route for processiong POST request:
+
+```ruby
+# config/routes.rb
+
+resources :products do
+  collection do
+    post 'search'
+end
+end
+```
+
+# Example:
+
 ```ruby
 class ProductsController < ApplicationController
 
@@ -38,5 +54,16 @@ def index
 end
 
 
+end
+```
+
+Route:
+```ruby
+# config/routes.rb
+
+resources :products do
+  collection do
+    post 'search'
+end
 end
 ```
