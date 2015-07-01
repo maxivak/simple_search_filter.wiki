@@ -2,6 +2,11 @@ Welcome to the simple_search_filter wiki!
 
 # Features
 
+## Config
+
+## Fields
+* [Field options](field-options)
+
 ## Search modes
 * [Search using GET request](search-get)
 * [Search using POST-and-Redirect pattern](search-post)
