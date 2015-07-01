@@ -22,8 +22,12 @@ Welcome to the simple_search_filter wiki!
 * [Pagination](pagination)
 * [Sortable columns](sortable-columns)
 
+# Customization
+* [Customization](customization)
+
 # How it works
 * [How it works](dev-insights)
+
 
 # Examples
 
