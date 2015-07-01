@@ -15,7 +15,7 @@ Welcome to the simple_search_filter wiki!
 **Filter data**
 * [Access filter data](filter-data)
 
-** Search model
+**Search model**
 * [Search model](search-model)
 
 **View**
