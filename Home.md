@@ -14,7 +14,7 @@ Welcome to the simple_search_filter wiki!
 
 ## View
 * [Pagination](pagination)
-* [Sortable columns](sortable columns)
+* [Sortable columns](sortable-columns)
 
 # Examples
 
