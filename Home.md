@@ -9,8 +9,6 @@ Welcome to the simple_search_filter wiki!
 **Fields**
 * [Field options](field-options)
 
-**Config**
-* [Config](config)
 
 **Filter data**
 * [Access filter data](filter-data)
@@ -22,7 +20,9 @@ Welcome to the simple_search_filter wiki!
 * [Pagination](pagination)
 * [Sortable columns](sortable-columns)
 
+
 # Customization
+* [Config](config)
 * [Customization](customization)
 
 # How it works
