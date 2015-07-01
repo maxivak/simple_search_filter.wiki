@@ -3,6 +3,7 @@ Welcome to the simple_search_filter wiki!
 # Features
 
 ## Config
+* [Config](config)
 
 ## Fields
 * [Field options](field-options)
