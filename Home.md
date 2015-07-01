@@ -12,6 +12,9 @@ Welcome to the simple_search_filter wiki!
 ## Search model
 * [Search model](search-model)
 
+## View helpers
+* [Sortable columns](sortable columns)
+
 # Examples
 
 [Examples](examples)
