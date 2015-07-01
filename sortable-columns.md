@@ -4,7 +4,7 @@ use view helpers to make columns of in table header sortable.
 Example
 
 # View:
-
+```ruby
 %table.table.table-striped.table-bordered
   %tr
     %th
@@ -12,7 +12,7 @@ Example
     %th
       = link_to_sortable_column :category_id, 'Category'
 
-
+```
 
 # View helpers
 
