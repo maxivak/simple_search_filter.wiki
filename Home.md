@@ -23,6 +23,7 @@ Welcome to the simple_search_filter wiki!
 * [Sortable columns](sortable-columns)
 
 # How it works
+* [How it works](dev-insights)
 
 # Examples
 
