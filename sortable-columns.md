@@ -24,7 +24,8 @@ link_to_sortable_column(field_name, title, html_options)
 
 **options:**
 
-* show arrows (as/desc) when data is sorted by this column.
+* show_arrows
+Show arrows (asc/desc) when data is sorted by this column.
 
 ```ruby
 = link_to_sortable_column :category_id, 'Category', {:show_arrows=>true}
