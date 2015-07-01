@@ -1,6 +1,6 @@
 # Access filter data
 
-Use filter in action:
+## Use filter data in action:
 ```ruby
 # app/controllers/products_controller.rb
 
@@ -21,5 +21,14 @@ def index
 end
 
 
+end
+```
+
+## Set value for filter
+
+set value directly:
+```ruby
+def index
+	@filter.set 'user_id', current_user.id
 end
 ```
