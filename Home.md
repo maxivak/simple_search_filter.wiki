@@ -6,6 +6,9 @@ Welcome to the simple_search_filter wiki!
 * [Search using GET request](search-get)
 * [Search using POST-and-Redirect pattern](search-post)
 
+## Filter data
+* [Access filter data](filter-data)
+
 ## Search model
 * [Search model](search-model)
 
