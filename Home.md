@@ -36,7 +36,8 @@ Welcome to the simple_search_filter wiki!
 * [Checkbox](ex-checkbox)
 * [Ignore field in search](ex-ignore-field)
 * [Custom HTML options for field](ex-custom-html-field)
-
+* [Filter by one column while clearing other filters](ex-filter-one-column)
+* [Back link](ex-back-to-index)
 
 [All examples](examples)
 
