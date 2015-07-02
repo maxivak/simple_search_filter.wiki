@@ -39,5 +39,4 @@ Welcome to the simple_search_filter wiki!
 * [Filter by one column while clearing other filters](ex-filter-one-column)
 * [Back link](ex-back-to-index)
 
-[All examples](examples)
 
