@@ -12,6 +12,7 @@ Welcome to the simple_search_filter wiki!
 
 **Filter data**
 * [Access filter data](filter-data)
+* [Save data in session](data-session)
 
 **Search model**
 * [Search model](search-model)
