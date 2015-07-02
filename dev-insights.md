@@ -16,9 +16,16 @@ it creates a new method in controller
 
 filter:
 
+## class Filter
 class Filter - object methods:
+
 .get_where - makes where from filter values
 
 your model:
 
 def search
+
+
+## Form
+
+When the form is submitted it uses param `filter_cmd=apply`
