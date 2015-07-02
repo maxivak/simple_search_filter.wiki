@@ -1,5 +1,5 @@
 # Set filter for one column and clear filters for other columns
-If you have filters set for a page and want to filter only by one column, then use `filter_cmd=set' for a link.
+If you have filters set for a page and want to filter only by one column, then use `filter_cmd=set` for a link.
 
 example:
 
