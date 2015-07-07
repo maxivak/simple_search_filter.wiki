@@ -26,7 +26,7 @@ condition: :custom, condition_scope: :myscope
 'myscope' should be defined in your model.
 
 
-**example:**
+**Example. Search using custom scope**
 
 controller:
 ```ruby
@@ -62,7 +62,7 @@ def self.where_parent(parent_id)
 end
 ```
 
-** Example. Autocomplete field with custom scope **
+**Example. Autocomplete field with custom scope **
 
 define filter:
 ```ruby
