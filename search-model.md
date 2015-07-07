@@ -62,7 +62,7 @@ def self.where_parent(parent_id)
 end
 ```
 
-**Example. Autocomplete field with custom scope **
+**Example. Autocomplete field with custom scope**
 
 define filter:
 ```ruby
