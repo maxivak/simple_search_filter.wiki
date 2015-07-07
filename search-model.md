@@ -62,6 +62,47 @@ def self.where_parent(parent_id)
 end
 ```
 
+** Example. Autocomplete field with custom scope **
+
+define filter:
+```ruby
+# controller
+  search_filter :index, {save_session: true, search_method: :post_and_redirect, url: :products_path, search_url: :search_products_path, search_action: :search} do
+    default_order "price", 'asc'
+
+    # autocomplete with custom scope
+    field :category, :string,  :autocomplete, {label: 'Category', default_value: '', ignore_value: '', search_by: :id, source_query: :autocomplete_category_title_categories_path, condition: :custom, condition_scope: :of_category}
+
+
+```
+
+model:
+```ruby
+class Product < ActiveRecord::Base
+  belongs_to :category
+
+  searchable_by_simple_filter
+
+  scope :of_category, lambda {  |category_id| where_category(category_id) }
+
+
+  def self.where_category(id)
+    v = (id.to_i rescue 0)
+    if v>0
+      where(category_id: id)
+    else
+      where("1=1")
+    end
+  end
+
+
+end
+
+
+```
+
+
+
 
 ## custom query
 use options for a field in a filter:
