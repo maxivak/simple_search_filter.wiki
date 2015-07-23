@@ -28,4 +28,4 @@ view:
 
 ```
 
-After you click the link it will show products in that category - no matter what filters was set before.
+After you click the link it will show products in that category - no matter what filters were set before.
