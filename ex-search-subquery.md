@@ -4,10 +4,8 @@ If you need to search by a field from another model then you can use option `con
 
 ## Example. Search by field in another model
 
-In our example we have orders and products.
-An order can have many products, and product belongs to a category.
-We want to find orders which has products from a certain category.
-
+In our example we have orders and clients. Client has a city field.
+We want to find orders by clients from a certain city.
 
 Model:
 ```ruby
