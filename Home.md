@@ -35,6 +35,7 @@ Welcome to the simple_search_filter wiki!
 * [Basic search using POST request](ex-search-post-basic)
 * [Checkbox](ex-checkbox)
 * [Ignore field in search](ex-ignore-field)
+* [Search by fields in another model](ex-search-subquery)
 * [Custom HTML options for field](ex-custom-html-field)
 * [Filter by one column while clearing other filters](ex-filter-one-column)
 * [Back link](ex-back-to-index)
