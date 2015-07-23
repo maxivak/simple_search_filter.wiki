@@ -4,10 +4,27 @@ If you need to search by a field from another model then you can use option `con
 
 ## Example. Search by field in another model
 
-In our example we have orders and clients. Client has a city field.
+In our example we have orders and clients. Client has a city field of type string.
 We want to find orders by clients from a certain city.
 
-Model:
+Models:
 ```ruby
+# app/models/order.rb
+
+class Order < ActiveRecord::Base
+  belongs_to :client
+
+end
+
 ```
 
+```ruby
+
+# app/models/client.rb
+
+class Client < ActiveRecord::Base
+  has_many :orders
+
+end
+
+```
