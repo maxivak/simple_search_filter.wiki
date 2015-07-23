@@ -28,3 +28,92 @@ class Client < ActiveRecord::Base
 end
 
 ```
+
+Routes:
+```ruby
+Rails.application.routes.draw do
+  ...
+
+  resources :orders do
+    collection do
+      post :search
+    end
+  end
+  
+end
+```
+
+Define filter in controller `app/controllers/order_controller.rb`:
+```ruby
+class OrdersController < ApplicationController
+
+  search_filter :index, {save_session: true, search_method: :post_and_redirect, url: :orders_path, search_url: :search_orders_path, search_action: :search} do
+    default_order "id", 'desc'
+
+    # custom scope
+    field :city, :string,  :text, {label: 'City', default_value: '', ignore_value: '', search_by: :id, condition: :custom, condition_scope: :of_client_city}
+
+  end
+
+
+  def index
+    @items = Order.includes(:client).by_filter(@filter)
+
+  end
+
+
+end
+
+```
+
+Orders will be searched by city of client.
+
+Because we search orders and `city` field belongs to client, then we need to use a custom search method `condition: :custom` and specify a scope `condition_scope: :of_client_city`.
+
+Define scope `:of_client_city` in Order model:
+```ruby
+class Order < ActiveRecord::Base
+  belongs_to :client
+
+  # search
+  searchable_by_simple_filter
+
+  scope :of_client_city, lambda {  |city| where_client_city(city) }
+
+  def self.where_client_city(v)
+    if v.present?
+      where(client_id: Client.select("id").where(:city => v))
+    else
+      where("1=1")
+    end
+  end
+
+```
+
+That's it. The rest is done by the simple_search_filter gem.
+
+View:
+```ruby
+%h1 Orders
+
+Filter:
+= inline_filter_form_for @filter
+%br
+%table.table.table-bordered
+  %tr
+    %th= link_to_sortable_column :id, 'ID'
+    %th Client name
+    %th Client city
+
+  - @items.each do |item|
+    %tr
+      %td=item.id
+      %td= item.client.name
+      %td= item.client.city
+
+= paginate @items
+%br
+Found: #{@items.total_count}
+
+
+```
