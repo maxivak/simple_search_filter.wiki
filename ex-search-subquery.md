@@ -4,17 +4,12 @@ If you need to search by a field from another model then you can use option `con
 
 ## Example. Search by field in another model
 
-In our example we have clients, orders and products.
-A client can make many orders, and each order can have many products.
-We want to search clients and show only clients who bought a certain product.
+In our example we have orders and products.
+An order can have many products, and product belongs to a category.
+We want to find orders which has products from a certain category.
 
 
 Model:
 ```ruby
-class Client < ActiveRecord::Base
-  has_many :orders
-
-end
-
 ```
 
