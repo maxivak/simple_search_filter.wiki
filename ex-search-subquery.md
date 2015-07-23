@@ -135,6 +135,11 @@ Found: #{@items.total_count}
 It will search orders using a subquery in where clause.
 i.e. having city = 'london' the query to the database would be like:
 ```sql
-SELECT  `orders`.* FROM `orders` WHERE `orders`.`client_id` IN (SELECT `clients`.`id` FROM `clients` WHERE `clients`.`city` = 'london') AND (1=1 )  ORDER BY id desc LIMIT 25 OFFSET 0
+SELECT  `orders`.* 
+FROM `orders` 
+WHERE `orders`.`client_id` IN (
+     SELECT `clients`.`id` FROM `clients` WHERE `clients`.`city` = 'london'
+) AND (1=1 )  
+ORDER BY id desc LIMIT 25 OFFSET 0
 
 ```
