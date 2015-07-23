@@ -1,5 +1,5 @@
 # Search by field in another model
-If you need to search by a field from another model then you can use option `condition: :custom` and use scopes in the main model.
+If you need to search by a field from another model then you can use option `condition: :custom` and define scope in the main model.
 
 
 ## Example. Search by field in another model
