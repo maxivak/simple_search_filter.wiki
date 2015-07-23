@@ -1,5 +1,16 @@
 # Search by field in another model
-If you need to search by a field from another model then you can use option `condition: :custom` and define scope in the main model.
+If you need to search by a field from another model then you can use options `condition: :custom`, `condition_scope: :_your_scope_name_` and define scope in the main model.
+
+```ruby
+  search_filter :index, {save_session: true, search_method: :post_and_redirect, url: :orders_path, search_url: :search_orders_path, search_action: :search} do
+    default_order "id", 'desc'
+
+    # custom scope
+    field :city, :string,  :text, {label: 'City', default_value: '', ignore_value: '', search_by: :id, condition: :custom, condition_scope: :of_client_city}
+
+  end
+
+```
 
 
 ## Example. Search by field in another model
