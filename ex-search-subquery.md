@@ -113,11 +113,13 @@ Filter:
 %table.table.table-bordered
   %tr
     %th= link_to_sortable_column :id, 'ID'
+    %th Date
     %th Client name
     %th Client city
 
   - @items.each do |item|
     %tr
+      %td=item.created_at
       %td=item.id
       %td= item.client.name
       %td= item.client.city
@@ -125,6 +127,5 @@ Filter:
 = paginate @items
 %br
 Found: #{@items.total_count}
-
 
 ```
