@@ -1,4 +1,4 @@
-# Search by field in another model
+# Search by a field in another model
 If you need to search by a field from another model then you can use options `condition: :custom`, `condition_scope: :_your_scope_name_` and define scope in the main model.
 
 ```ruby
