@@ -54,7 +54,7 @@ Rails.application.routes.draw do
 end
 ```
 
-Define filter in controller `app/controllers/order_controller.rb`:
+Define filter in controller `app/controllers/orders_controller.rb`:
 ```ruby
 class OrdersController < ApplicationController
 
