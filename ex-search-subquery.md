@@ -103,7 +103,7 @@ class Order < ActiveRecord::Base
 
 That's it. The rest is done by the simple_search_filter gem.
 
-View:
+View `app/views/orders/index.html.haml`:
 ```ruby
 %h1 Orders
 
