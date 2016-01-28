@@ -10,11 +10,18 @@ If the page is opened without params then it will restore saved filter from sess
 
 ## Options
 
+Options for search_filter:
 * save_session - set to true, 
 * search_method - set to :post_and_redirect, 
 * search_url - route for search page
 * search_action - name of the action in controller corresponding to :search_url. By default, :search_action = :search
 
+Example:
+
+```
+search_filter :index, {save_session: true, search_method: :post_and_redirect, url: :products_url, search_url: :search_products_url, search_action: :search} do
+
+```
 
 When user submits the filter form, it will be POSTed to page defined by `:search_url`, processed by action defined by `:search_action`, and redirected to the page. 
 Data for each filter are saved in session.
