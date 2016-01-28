@@ -24,7 +24,7 @@ search_filter :index, {save_session: true, search_method: :post_and_redirect, ur
 
 ```
 
-Process:
+## Workflow
 * User submits the filter form;
 * Form data are POSTed to page defined by `:search_url` and processed by controller action defined by `:search_action`;
 * Data for each filter are saved in session;
