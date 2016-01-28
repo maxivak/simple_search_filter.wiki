@@ -8,12 +8,12 @@ Workflow:
 If the page is opened without params then it will restore saved filter from session.
 
 
-## Options for search_filter:
+## Options
 
-* save_session: true, 
-* search_method: :post_and_redirect, 
-* search_url: route for search page
-* search_action: name of the action in controller corresponding to :search_url. By default, :search_action = :search
+* save_session - set to true, 
+* search_method - set to :post_and_redirect, 
+* search_url - route for search page
+* search_action - name of the action in controller corresponding to :search_url. By default, :search_action = :search
 
 
 When user submits the filter form, it will be POSTed to page defined by `:search_url`, processed by action defined by `:search_action`, and redirected to the page. 
