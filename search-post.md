@@ -13,6 +13,7 @@ If the page is opened without params then it will restore saved filter from sess
 Options for search_filter:
 * save_session - set to true, 
 * search_method - set to :post_and_redirect, 
+* url - route for index page
 * search_url - route for search page
 * search_action - name of the action in controller corresponding to :search_url. By default, :search_action = :search
 
@@ -23,8 +24,13 @@ search_filter :index, {save_session: true, search_method: :post_and_redirect, ur
 
 ```
 
-When user submits the filter form, it will be POSTed to page defined by `:search_url`, processed by action defined by `:search_action`, and redirected to the page. 
-Data for each filter are saved in session.
+Process:
+* User submits the filter form;
+* Form data are POSTed to page defined by `:search_url` and processed by controller action defined by `:search_action`;
+* Data for each filter are saved in session;
+* It redirects to the page defined by :url. 
+
+
 
 
 ## Routes
